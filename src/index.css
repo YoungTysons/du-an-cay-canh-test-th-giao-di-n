@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 /* src/index.css */
 * {
   margin: 0;
@@ -12,10 +16,7 @@ html, body {
   background-color: #ffffff;
 }
 
-/* Đảm bảo nội dung không bị Navbar đè mất (Navbar cao khoảng 70px) */
-body {
-  padding-top: 80px;
-}
+
 
 .khung-chinh {
   max-width: 1200px;
